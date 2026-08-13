@@ -9,7 +9,7 @@ lib: allSystems: defaultSystems: rec {
   devShell =
     {
       pkgs,
-      lsp ? null,
+      lsp ? "",
       erlang ? pkgs.erlang,
       elixir ? pkgs.elixir,
       wxSupport ? true,

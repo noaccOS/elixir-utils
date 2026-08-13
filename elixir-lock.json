@@ -1,4 +1,94 @@
 {
+  "1.20.3": {
+    "rev": "6efe0fc7cb471fa6f92bdde41c7541eb4e968781",
+    "ref": "refs/tags/v1.20.3",
+    "version": "1.20.3",
+    "minor": "1_20"
+  },
+  "1.20.2": {
+    "rev": "545dddf138e4cb1ee874e6f2c26882c9b438f551",
+    "ref": "refs/tags/v1.20.2",
+    "version": "1.20.2",
+    "minor": "1_20"
+  },
+  "1.20.1": {
+    "rev": "97c1e1ec0cb4e5ab0a56057730229ba482607285",
+    "ref": "refs/tags/v1.20.1",
+    "version": "1.20.1",
+    "minor": "1_20"
+  },
+  "1.20.0-rc.6": {
+    "rev": "285c15f1ab825ff5cef8f0d090a2f06c7f427d07",
+    "ref": "refs/tags/v1.20.0-rc.6",
+    "version": "1.20.0-rc.6",
+    "minor": "1_20"
+  },
+  "1.20.0-rc.5": {
+    "rev": "6050b8400a8638d691e383c417f7c024cbadfe32",
+    "ref": "refs/tags/v1.20.0-rc.5",
+    "version": "1.20.0-rc.5",
+    "minor": "1_20"
+  },
+  "1.20.0-rc.4": {
+    "rev": "9e4eb3dc49b015a64bf0d5143954cf2d38070126",
+    "ref": "refs/tags/v1.20.0-rc.4",
+    "version": "1.20.0-rc.4",
+    "minor": "1_20"
+  },
+  "1.20.0-rc.3": {
+    "rev": "2db87ebc70ec3787602444800ecf8372b1571b12",
+    "ref": "refs/tags/v1.20.0-rc.3",
+    "version": "1.20.0-rc.3",
+    "minor": "1_20"
+  },
+  "1.20.0-rc.2": {
+    "rev": "0df45fdba16e6ab8f59a30e9f0c1e281a24c7ef2",
+    "ref": "refs/tags/v1.20.0-rc.2",
+    "version": "1.20.0-rc.2",
+    "minor": "1_20"
+  },
+  "1.20.0-rc.1": {
+    "rev": "3bb5f92fa91a7cd7cddb67618f5f6ac3f8015d2e",
+    "ref": "refs/tags/v1.20.0-rc.1",
+    "version": "1.20.0-rc.1",
+    "minor": "1_20"
+  },
+  "1.20.0-rc.0": {
+    "rev": "0f9d9190741195d812f04eed5ac6a01c44d45d92",
+    "ref": "refs/tags/v1.20.0-rc.0",
+    "version": "1.20.0-rc.0",
+    "minor": "1_20"
+  },
+  "1.20.0": {
+    "rev": "853b7cd719bce7df87be4271ee91c90acdf706e1",
+    "ref": "refs/tags/v1.20.0",
+    "version": "1.20.0",
+    "minor": "1_20"
+  },
+  "1.20-latest": {
+    "rev": "31288d2267f08544737c27d54a2d86ff424a903f",
+    "ref": "refs/tags/v1.20-latest",
+    "version": "1.20-latest",
+    "minor": "1_20"
+  },
+  "1.19.5": {
+    "rev": "d33fd8e413fe98e0e54dde7ef94fadb272b1ef67",
+    "ref": "refs/tags/v1.19.5",
+    "version": "1.19.5",
+    "minor": "1_19"
+  },
+  "1.19.4": {
+    "rev": "794441a2554f100ef1e58b77b4429cd6390f4f31",
+    "ref": "refs/tags/v1.19.4",
+    "version": "1.19.4",
+    "minor": "1_19"
+  },
+  "1.19.3": {
+    "rev": "427d21e410d1846c232d0a0b0e87cce629884dfa",
+    "ref": "refs/tags/v1.19.3",
+    "version": "1.19.3",
+    "minor": "1_19"
+  },
   "1.19.2": {
     "rev": "87cbf06ff1323fb4d67d1f3984120eef244e4005",
     "ref": "refs/tags/v1.19.2",
@@ -36,7 +126,7 @@
     "minor": "1_19"
   },
   "1.19-latest": {
-    "rev": "92094c9ef1e78ee2e7ecb0262a2eb7d7aa14b743",
+    "rev": "d33fd8e413fe98e0e54dde7ef94fadb272b1ef67",
     "ref": "refs/tags/v1.19-latest",
     "version": "1.19-latest",
     "minor": "1_19"
@@ -78,7 +168,7 @@
     "minor": "1_18"
   },
   "1.18-latest": {
-    "rev": "a622a8ef92f58a861b9e0872d3dc669756a0ee0e",
+    "rev": "ef36b163b30ec72c8f2d10bff65bf455e0829bcf",
     "ref": "refs/tags/v1.18-latest",
     "version": "1.18-latest",
     "minor": "1_18"

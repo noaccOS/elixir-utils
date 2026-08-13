@@ -1,4 +1,148 @@
 {
+  "29.0.5": {
+    "rev": "9f81bfd47dc6b158014f27e7d96224e0c215ce76",
+    "ref": "refs/tags/OTP-29.0.5",
+    "version": "29.0.5",
+    "minor": "29"
+  },
+  "29.0.4": {
+    "rev": "a1f686ce28059bee32fa1216e5fa3fa629e70814",
+    "ref": "refs/tags/OTP-29.0.4",
+    "version": "29.0.4",
+    "minor": "29"
+  },
+  "29.0.3": {
+    "rev": "1ba04e840d380cd72d4943fb3d4663b54bbc54d8",
+    "ref": "refs/tags/OTP-29.0.3",
+    "version": "29.0.3",
+    "minor": "29"
+  },
+  "29.0.2": {
+    "rev": "3553f22a7dbd80b04ba05bea8835b2ed68ca8d62",
+    "ref": "refs/tags/OTP-29.0.2",
+    "version": "29.0.2",
+    "minor": "29"
+  },
+  "29.0.1": {
+    "rev": "af39a3759634d09495912a4e4edf9dd5eecb23a8",
+    "ref": "refs/tags/OTP-29.0.1",
+    "version": "29.0.1",
+    "minor": "29"
+  },
+  "29.0-rc3": {
+    "rev": "2735a4ed6575fdb11c517ce97bd3b1289f2d7108",
+    "ref": "refs/tags/OTP-29.0-rc3",
+    "version": "29.0-rc3",
+    "minor": "29"
+  },
+  "29.0-rc2": {
+    "rev": "81379e9b17fad721acae663a43329f3a3584f5b3",
+    "ref": "refs/tags/OTP-29.0-rc2",
+    "version": "29.0-rc2",
+    "minor": "29"
+  },
+  "29.0-rc1": {
+    "rev": "19665fb83a45bbcdbfb734bf8f5423c15b852c51",
+    "ref": "refs/tags/OTP-29.0-rc1",
+    "version": "29.0-rc1",
+    "minor": "29"
+  },
+  "29.0": {
+    "rev": "37493f3b27eb0c451905fd34e21d20316d4202b6",
+    "ref": "refs/tags/OTP-29.0",
+    "version": "29.0",
+    "minor": "29"
+  },
+  "28.5.0.5": {
+    "rev": "911d51320e828f56daad849f7f1b8cd7c1a321c8",
+    "ref": "refs/tags/OTP-28.5.0.5",
+    "version": "28.5.0.5",
+    "minor": "28"
+  },
+  "28.5.0.4": {
+    "rev": "783b3704e77158ce93a6ba5e777946cc4b8d2f85",
+    "ref": "refs/tags/OTP-28.5.0.4",
+    "version": "28.5.0.4",
+    "minor": "28"
+  },
+  "28.5.0.3": {
+    "rev": "b5eaef30194b938c93be43531598e2bb69c79152",
+    "ref": "refs/tags/OTP-28.5.0.3",
+    "version": "28.5.0.3",
+    "minor": "28"
+  },
+  "28.5.0.2": {
+    "rev": "4a761009f96e5f7c01d9e1fbd9bf6165e99ef08f",
+    "ref": "refs/tags/OTP-28.5.0.2",
+    "version": "28.5.0.2",
+    "minor": "28"
+  },
+  "28.5.0.1": {
+    "rev": "3370aedbc94b5fea87bdb2c9a3765de9e02f4412",
+    "ref": "refs/tags/OTP-28.5.0.1",
+    "version": "28.5.0.1",
+    "minor": "28"
+  },
+  "28.5": {
+    "rev": "fc91226e454a9b8499791dfb7e6ceb867907bf41",
+    "ref": "refs/tags/OTP-28.5",
+    "version": "28.5",
+    "minor": "28"
+  },
+  "28.4.3": {
+    "rev": "07fb9f5a9f7a75bbb8e7c83c996a00c55dc115ea",
+    "ref": "refs/tags/OTP-28.4.3",
+    "version": "28.4.3",
+    "minor": "28"
+  },
+  "28.4.2": {
+    "rev": "73c4b0e0888809593b6311b7f3d3c97608b1e30e",
+    "ref": "refs/tags/OTP-28.4.2",
+    "version": "28.4.2",
+    "minor": "28"
+  },
+  "28.4.1": {
+    "rev": "2aaaaa223b7d9e3acce8ec1c16b79895db059678",
+    "ref": "refs/tags/OTP-28.4.1",
+    "version": "28.4.1",
+    "minor": "28"
+  },
+  "28.4": {
+    "rev": "38fb1001e57cfdab0a196335440c92a58f571b23",
+    "ref": "refs/tags/OTP-28.4",
+    "version": "28.4",
+    "minor": "28"
+  },
+  "28.3.3": {
+    "rev": "0952ee456046aa8b466cd29bbc729afbe4ae4108",
+    "ref": "refs/tags/OTP-28.3.3",
+    "version": "28.3.3",
+    "minor": "28"
+  },
+  "28.3.2": {
+    "rev": "8c134842520aaa6bb9f673c464a95c1576597c6e",
+    "ref": "refs/tags/OTP-28.3.2",
+    "version": "28.3.2",
+    "minor": "28"
+  },
+  "28.3.1": {
+    "rev": "70bf388b6c1a46ae740bcee18f99e7da318433d5",
+    "ref": "refs/tags/OTP-28.3.1",
+    "version": "28.3.1",
+    "minor": "28"
+  },
+  "28.3": {
+    "rev": "0d237f43a5ec5af62c65d9c5906fb1359bb6f516",
+    "ref": "refs/tags/OTP-28.3",
+    "version": "28.3",
+    "minor": "28"
+  },
+  "28.2": {
+    "rev": "c432631c9da325841e214f50580ce07f9d998d42",
+    "ref": "refs/tags/OTP-28.2",
+    "version": "28.2",
+    "minor": "28"
+  },
   "28.1.1": {
     "rev": "6bd819c252ad45cfcc295d9a3cb84ddf7ed481f4",
     "ref": "refs/tags/OTP-28.1.1",
@@ -64,6 +208,72 @@
     "ref": "refs/tags/OTP-28.0",
     "version": "28.0",
     "minor": "28"
+  },
+  "27.3.4.16": {
+    "rev": "300113f9b649fa7c75fd4b6e208cf32faba1a8db",
+    "ref": "refs/tags/OTP-27.3.4.16",
+    "version": "27.3.4.16",
+    "minor": "27"
+  },
+  "27.3.4.15": {
+    "rev": "30106b0ecf7264bfc1aa5a7e2011f3b999904ee8",
+    "ref": "refs/tags/OTP-27.3.4.15",
+    "version": "27.3.4.15",
+    "minor": "27"
+  },
+  "27.3.4.14": {
+    "rev": "c42a4e41961e1560db64ea5cf053af475e92f04a",
+    "ref": "refs/tags/OTP-27.3.4.14",
+    "version": "27.3.4.14",
+    "minor": "27"
+  },
+  "27.3.4.13": {
+    "rev": "26aafb71dbd310e2b73f408abae4ef54f65a7dae",
+    "ref": "refs/tags/OTP-27.3.4.13",
+    "version": "27.3.4.13",
+    "minor": "27"
+  },
+  "27.3.4.12": {
+    "rev": "77ae9cd85032f3a37f6de67eef45866b6cd6d7e4",
+    "ref": "refs/tags/OTP-27.3.4.12",
+    "version": "27.3.4.12",
+    "minor": "27"
+  },
+  "27.3.4.11": {
+    "rev": "34c963c833758926acd88e2192b8d8beda99c928",
+    "ref": "refs/tags/OTP-27.3.4.11",
+    "version": "27.3.4.11",
+    "minor": "27"
+  },
+  "27.3.4.10": {
+    "rev": "e6c22d50f8464dbeece32cb3f84bff7bd330c6cd",
+    "ref": "refs/tags/OTP-27.3.4.10",
+    "version": "27.3.4.10",
+    "minor": "27"
+  },
+  "27.3.4.9": {
+    "rev": "ec9c5a3f53420768ab6157f15209d06b9f96ee31",
+    "ref": "refs/tags/OTP-27.3.4.9",
+    "version": "27.3.4.9",
+    "minor": "27"
+  },
+  "27.3.4.8": {
+    "rev": "777ba02ed63853f541a6f210926e50635a2459f3",
+    "ref": "refs/tags/OTP-27.3.4.8",
+    "version": "27.3.4.8",
+    "minor": "27"
+  },
+  "27.3.4.7": {
+    "rev": "c14e02336296bc5b0bb46870e71c133da0cb54fe",
+    "ref": "refs/tags/OTP-27.3.4.7",
+    "version": "27.3.4.7",
+    "minor": "27"
+  },
+  "27.3.4.6": {
+    "rev": "e506e9f1fe9576dc6473061f8876688ff2e26799",
+    "ref": "refs/tags/OTP-27.3.4.6",
+    "version": "27.3.4.6",
+    "minor": "27"
   },
   "27.3.4.5": {
     "rev": "34479cca3b0b9fd64189d0d93335283913e4d04a",
@@ -208,6 +418,36 @@
     "ref": "refs/tags/OTP-27.0",
     "version": "27.0",
     "minor": "27"
+  },
+  "26.2.5.21": {
+    "rev": "70f3e0f7689969e21907f7ab5497d8e0873dec30",
+    "ref": "refs/tags/OTP-26.2.5.21",
+    "version": "26.2.5.21",
+    "minor": "26"
+  },
+  "26.2.5.20": {
+    "rev": "90561bc1fe92cf1349917c9d4ddce9dd59cf8843",
+    "ref": "refs/tags/OTP-26.2.5.20",
+    "version": "26.2.5.20",
+    "minor": "26"
+  },
+  "26.2.5.19": {
+    "rev": "c4bed1b708ba26971e4d172cd45809699c3489da",
+    "ref": "refs/tags/OTP-26.2.5.19",
+    "version": "26.2.5.19",
+    "minor": "26"
+  },
+  "26.2.5.18": {
+    "rev": "ebe8dbd12eb4392cd4a6ed42bbeaa4e8f34c3b09",
+    "ref": "refs/tags/OTP-26.2.5.18",
+    "version": "26.2.5.18",
+    "minor": "26"
+  },
+  "26.2.5.17": {
+    "rev": "efd7d0f0b6bec697a26d25fd3932f3df9257683e",
+    "ref": "refs/tags/OTP-26.2.5.17",
+    "version": "26.2.5.17",
+    "minor": "26"
   },
   "26.2.5.16": {
     "rev": "9c1b977ffb35913410c178b569947238bd110bac",
